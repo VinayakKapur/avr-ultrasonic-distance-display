@@ -1,0 +1,13 @@
+# ELF debug binary (not needed by end users)
+*.elf
+
+# Demo video files (upload to YouTube, link from README)
+*.MOV
+*.mov
+*.mp4
+
+# Scratch / debugging files
+test.c
+
+# macOS
+.DS_Store
